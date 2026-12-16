@@ -5,7 +5,6 @@ import Link from "next/link";
 import Image from "next/image";
 import {
   ArrowLeft,
-  ArrowRight,
   Compass,
   Maximize2,
   RotateCcw,
@@ -15,7 +14,6 @@ import {
 } from "lucide-react";
 import { APARTMENTS, type ApartmentType } from "@/data/project";
 import { useLanguage } from "@/lib/language-context";
-import { PriceCalculator } from "./PriceCalculator";
 
 interface ApartmentDetailClientProps {
   apartment: ApartmentType;
@@ -203,23 +201,11 @@ export function ApartmentDetailClient({ apartment }: ApartmentDetailClientProps)
                   </div>
                 </dl>
 
-                <div className="mt-8">
-                  <Link
-                    href={`/contact?type=${apartment.id}`}
-                    className="flex w-full items-center justify-center gap-2 bg-[#B99A5B] px-6 py-4 text-xs font-semibold tracking-[0.16em] text-[#08142F] uppercase hover:bg-[#D4BA80] transition-colors"
-                  >
-                    <span>{t.apartments.inquireThisType}</span>
-                    <ArrowRight className="h-4 w-4" />
-                  </Link>
-                </div>
               </div>
             </div>
           </div>
         </div>
       </section>
-
-      {/* Pre-selected Price Calculator */}
-      <PriceCalculator initialApartmentId={apartment.id} />
 
       {/* Other Apartment Types */}
       <section className="py-16 bg-[#F5F6F8] border-t border-[#C8CDD8]/40">

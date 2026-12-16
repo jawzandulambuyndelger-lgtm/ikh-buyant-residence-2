@@ -10,7 +10,6 @@ export const TRANSLATIONS = {
       construction: "БАРИЛГЫН ЯВЦ",
       location: "БАЙРШИЛ",
       contact: "ХОЛБОО БАРИХ",
-      bookCta: "БАЙР ЗАХИАЛАХ",
     },
     hero: {
       eyebrow: "ШИНЭ АМЬДРАЛЫН ОРЧИН",
@@ -75,29 +74,7 @@ export const TRANSLATIONS = {
       resetZoom: "Анхны хэмжээ",
       fullscreen: "Бүтэн дэлгэцээр үзэх",
       closeFullscreen: "Хаах",
-      inquireThisType: "ЭНЭ ЗАГВАРЫГ ЗАХИАЛАХ",
       otherTypesTitle: "БУСАД БАЙРНЫ СОНГОЛТУУД",
-    },
-    calculator: {
-      eyebrow: "ТӨЛБӨРИЙН ТООЦООЛУУР",
-      title: "ҮНИЙН БОЛОН ТӨЛБӨРИЙН ТООЦООЛУУР",
-      subtitle:
-        "Орон сууцны загвар болон урьдчилгаа төлбөрийн хувийг сонгон урьдчилсан тооцооллоо хийнэ үү.",
-      apartmentTypeLabel: "Байрны загвар сонгох",
-      areaLabel: "Нийт талбай (м²)",
-      pricePerSqmLabel: "м²-ийн үнэ (₮)",
-      pricePerSqmPlaceholder: "Борлуулалтын албанаас авсан м² үнээ оруулна уу",
-      downPaymentLabel: "Урьдчилгаа төлбөрийн хувь",
-      termMonthsLabel: "Үлдэгдэл төлөх хугацаа (сар)",
-      totalPriceLabel: "Нийт үнийн дүн (урьдчилсан)",
-      downPaymentAmountLabel: "Урьдчилгаа төлбөр",
-      remainingAmountLabel: "Үлдэгдэл төлбөр",
-      monthlyEstimateLabel: "Сарын төлбөрийн урьдчилсан тооцоо",
-      estimateDisclaimer:
-        "Анхааруулга: Энэхүү тооцоолуур нь зөвхөн урьдчилсан тооцооллын зориулалттай бөгөөд албан ёсны үнийн санал биш болно.",
-      enterPriceHint: "Тооцоолол харахын тулд м²-ийн үнэ оруулна уу.",
-      requestQuoteCta: "ҮНИЙН САНАЛ АВАХ",
-      monthsUnit: "сар",
     },
     facilities: {
       eyebrow: "ДЭД БҮТЭЦ БА ОРЧИН",
@@ -183,62 +160,33 @@ export const TRANSLATIONS = {
       eyebrow: "БАЙРШИЛ БА ОРЧИН",
       title: "БАЙРШИЛ",
       subtitle:
-        "Хан-Уул дүүргийн 25-р хороо, Нисэхийн дэнжийн зүүн талд байрлах шинэ орон сууцны бүс.",
-      addressLabel: "Албан ёсны хаяг",
-      openGoogleMaps: "GOOGLE MAPS ДЭЭР НЭЭХ",
-      mapNote:
-        "Тайлбар: Газрын зургийн байршил нь хаягийн хайлтаар тохируулагдсан болно. Яг нарийн цэг (GPS координат) баталгаажсаны дараа шинэчлэгдэнэ.",
+        "Хан-Уул дүүрэг, 25-р хороо, Нисэхийн дэнжийн зүүн талд, Буянт-Ухаа 1 хорооллын зүүн хойно.",
       surroundingsTitle: "ОРЧНЫ ДЭД БҮТЭЦ",
       surroundings: [
         {
           title: "Сургууль, цэцэрлэг",
           description:
-            "Хан-Уул дүүргийн 25-р хорооны орчимд ерөнхий боловсролын сургууль болон цэцэрлэгүүд байрладаг.",
+            "Хан-Уул дүүргийн 25-р хорооны орчимд Улсын 7-р сургууль, 163-р сургууль болон 223, 250, 290-р цэцэрлэгүүд зэрэг боловсролын байгууллагууд ойр байрладаг тул хүүхдүүд сургууль, цэцэрлэгтээ аюулгүй, богино хугацаанд хүрэх боломжтой.",
         },
         {
           title: "Нийтийн тээвэр",
           description:
-            "Нисэхийн чиглэлийн нийтийн тээврийн сүлжээнд холбогдсон байршил.",
+            "Нисэхийн тойрог болон Наадамчдын зам-ын нийтийн тээврийн гол зогсоолуудад ойр тул хотын төв, Яармаг болон Чингис Хаан олон улсын нисэх буудлын чиглэлд саадгүй зорчих дэд бүтэцтэй.",
         },
         {
           title: "Худалдаа, үйлчилгээ",
           description:
-            "Цогцолборын дотоод худалдаа үйлчилгээ болон ойр орчмын үйлчилгээний төвүүд.",
+            "Хотхоны дотоод худалдаа, үйлчилгээний талбайгаас гадна Буянт-Ухаа спорт цогцолбор, Steppe Arena, супермаркетууд, банк, эмийн сан болон хорооны өрхийн эмнэлэг зэрэг өдөр тутмын хэрэгцээт үйлчилгээний төвүүдтэй ойр оршдог.",
         },
       ],
     },
     contact: {
-      eyebrow: "БОРЛУУЛАЛТЫН АЛБА",
+      eyebrow: "ТӨСЛИЙН МЭДЭЭЛЭЛ",
       title: "ХОЛБОО БАРИХ",
-      subtitle:
-        "Байрны сонголт, үнийн мэдээлэл болон захиалгын нөхцөлийн талаар манай борлуулалтын албатай холбогдоно уу.",
-      phoneLabel: "Борлуулалтын утас",
-      callNow: "ЗАЛГАХ",
+      subtitle: "Төслийн талаарх мэдээллийг утас болон Facebook хуудсуудаар аваарай.",
+      phoneLabel: "Утас",
       facebookOfficialLabel: "Албан ёсны Facebook хуудас",
       facebookSalesLabel: "Борлуулалтын Facebook хуудас",
-      addressLabel: "Төслийн байршил",
-      formTitle: "БИДЭНТЭЙ ХОЛБОГДОНО УУ",
-      nameLabel: "Таны нэр",
-      namePlaceholder: "Овог, нэрээ оруулна уу",
-      phoneInputLabel: "Утасны дугаар",
-      phonePlaceholder: "Жишээ: 9911-XXXX",
-      apartmentSelectLabel: "Сонирхож буй байрны загвар",
-      apartmentSelectPlaceholder: "Загвар сонгох",
-      messageLabel: "Зурвас / Нэмэлт мэдээлэл",
-      messagePlaceholder: "Асуух зүйл эсвэл цаг товлох хүсэлтээ бичнэ үү...",
-      submitCta: "ЗАХИАЛГА ИЛГЭЭХ",
-      submitting: "Илгээж байна...",
-      validationName: "Та нэрээ оруулна уу.",
-      validationPhone: "Зөв утасны дугаар оруулна уу (хамгийн багадаа 8 орон).",
-      demoNoticeTitle: "Загвар горим (Backend холбогдоогүй байна)",
-      demoNoticeBody:
-        "Одоогоор захиалгын сервер холбогдоогүй тул таны мэдээлэл илгээгдээгүй байна. Шууд захиалга өгөх бол 7288-6000 дугаарт залгана уу.",
-      successTitle: "Хүсэлт амжилттай илгээгдлээ",
-      successBody:
-        "Манай борлуулалтын зөвлөх тантай удахгүй эргэн холбогдох болно.",
-      errorTitle: "Илгээхэд алдаа гарлаа",
-      errorBody:
-        "Түр хүлээгээд дахин оролдох эсвэл 7288-6000 дугаарт шууд холбогдоно уу.",
     },
     footer: {
       description:
@@ -258,7 +206,6 @@ export const TRANSLATIONS = {
       construction: "PROGRESS",
       location: "LOCATION",
       contact: "CONTACT",
-      bookCta: "INQUIRE NOW",
     },
     hero: {
       eyebrow: "A NEW STANDARD OF LIVING",
@@ -323,29 +270,7 @@ export const TRANSLATIONS = {
       resetZoom: "Reset",
       fullscreen: "Fullscreen",
       closeFullscreen: "Close",
-      inquireThisType: "INQUIRE ABOUT THIS TYPE",
       otherTypesTitle: "OTHER APARTMENT TYPES",
-    },
-    calculator: {
-      eyebrow: "PAYMENT ESTIMATOR",
-      title: "PRICE & PAYMENT CALCULATOR",
-      subtitle:
-        "Select an apartment type and down payment percentage to estimate your payment structure.",
-      apartmentTypeLabel: "Select Apartment Type",
-      areaLabel: "Total Area (m²)",
-      pricePerSqmLabel: "Price per m² (₮)",
-      pricePerSqmPlaceholder: "Enter price per m² from sales office",
-      downPaymentLabel: "Down Payment Percentage",
-      termMonthsLabel: "Remaining Term (months)",
-      totalPriceLabel: "Estimated Total Price",
-      downPaymentAmountLabel: "Down Payment",
-      remainingAmountLabel: "Remaining Balance",
-      monthlyEstimateLabel: "Estimated Monthly Payment",
-      estimateDisclaimer:
-        "Notice: All figures shown are estimates for planning purposes only and do not constitute an official price quote.",
-      enterPriceHint: "Enter a price per m² to view estimated calculations.",
-      requestQuoteCta: "REQUEST A QUOTE",
-      monthsUnit: "months",
     },
     facilities: {
       eyebrow: "INFRASTRUCTURE & AMENITIES",
@@ -431,62 +356,33 @@ export const TRANSLATIONS = {
       eyebrow: "NEIGHBORHOOD & ACCESS",
       title: "LOCATION",
       subtitle:
-        "Positioned on the east side of Nisekh Denj, 25th Khoroo, Khan-Uul District, Ulaanbaatar.",
-      addressLabel: "Official Address",
-      openGoogleMaps: "OPEN IN GOOGLE MAPS",
-      mapNote:
-        "Note: Map preview uses an address-based search until exact GPS pin coordinates are confirmed by the developer.",
-      surroundingsTitle: "NEARBY AMENITIES",
+        "25th Khoroo, Khan-Uul District, east of Nisekh Denj and northeast of the Buyant-Ukhaa 1 residential neighborhood.",
+      surroundingsTitle: "SURROUNDING INFRASTRUCTURE",
       surroundings: [
         {
           title: "Schools & Kindergartens",
           description:
-            "General education schools and kindergartens located within the 25th Khoroo, Khan-Uul District area.",
+            "Located near Public Schools No. 7 and No. 163, as well as Kindergartens No. 223, 250, and 290 in Khan-Uul District's 25th Khoroo, ensuring safe and short commutes for children.",
         },
         {
-          title: "Public Transport",
+          title: "Public Transportation",
           description:
-            "Connected to public transportation routes serving the Nisekh corridor.",
+            "Easy access to major bus stops along Nisekh Roundabout and Naadamchid Road, offering seamless connections to the city center, Yarmag, and Chinggis Khaan International Airport.",
         },
         {
           title: "Shopping & Services",
           description:
-            "On-site commercial and service areas complemented by neighborhood retail.",
+            "Close to Buyant-Ukhaa Sports Complex, Steppe Arena, supermarkets, banks, pharmacies, and the local family health center, alongside on-site commercial spaces.",
         },
       ],
     },
     contact: {
-      eyebrow: "SALES OFFICE",
+      eyebrow: "PROJECT INFORMATION",
       title: "CONTACT US",
-      subtitle:
-        "Reach out to our sales team for current pricing, availability, and private consultations.",
-      phoneLabel: "Sales Phone",
-      callNow: "CALL NOW",
+      subtitle: "Find project information by phone and on our Facebook pages.",
+      phoneLabel: "Phone",
       facebookOfficialLabel: "Official Facebook Page",
       facebookSalesLabel: "Sales Facebook Page",
-      addressLabel: "Project Address",
-      formTitle: "GET IN TOUCH",
-      nameLabel: "Full Name",
-      namePlaceholder: "Enter your full name",
-      phoneInputLabel: "Phone Number",
-      phonePlaceholder: "e.g. 9911-XXXX",
-      apartmentSelectLabel: "Preferred Apartment Type",
-      apartmentSelectPlaceholder: "Select apartment type",
-      messageLabel: "Message / Inquiry",
-      messagePlaceholder: "Write your question or preferred consultation time...",
-      submitCta: "SUBMIT INQUIRY",
-      submitting: "Submitting...",
-      validationName: "Please enter your name.",
-      validationPhone: "Please enter a valid phone number (at least 8 digits).",
-      demoNoticeTitle: "Demo Mode (No Backend Endpoint Configured)",
-      demoNoticeBody:
-        "No submission endpoint is currently configured, so this inquiry was not sent to a server. Please call 7288-6000 directly to speak with our sales office.",
-      successTitle: "Inquiry Submitted",
-      successBody:
-        "Thank you. A sales representative will contact you shortly.",
-      errorTitle: "Submission Failed",
-      errorBody:
-        "Please try again later or call our sales office directly at 7288-6000.",
     },
     footer: {
       description:

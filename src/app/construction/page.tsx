@@ -80,11 +80,6 @@ export default function ConstructionPage() {
                       </div>
 
                       <div className="mb-4 flex flex-wrap gap-2">
-                        {block.bookingLabel && (
-                          <span className="inline-flex items-center px-3 py-1 text-[11px] font-semibold tracking-[0.1em] uppercase bg-[#B99A5B] text-[#08142F]">
-                            {block.bookingLabel[lang]}
-                          </span>
-                        )}
                         <span
                           className={`inline-flex items-center gap-1.5 px-3 py-1 text-[11px] font-semibold tracking-[0.1em] uppercase ${
                             isActive

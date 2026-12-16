@@ -1,11 +1,13 @@
 import { defineConfig } from "@playwright/test";
 
+const baseURL = process.env.PLAYWRIGHT_BASE_URL || "http://localhost:3000";
+
 export default defineConfig({
   testDir: "./tests/browser",
   workers: 1,
   timeout: 120_000,
   use: {
-    baseURL: process.env.PLAYWRIGHT_BASE_URL || "http://localhost:3000",
+    baseURL,
     viewport: { width: 1440, height: 1000 },
     deviceScaleFactor: 1,
     reducedMotion: "reduce",
@@ -16,8 +18,8 @@ export default defineConfig({
     screenshot: "only-on-failure",
   },
   webServer: {
-    command: "npm run dev -- --port 3000",
-    url: "http://localhost:3000",
+    command: process.env.PLAYWRIGHT_SERVER_COMMAND || "npm run dev -- --port 3000",
+    url: baseURL,
     reuseExistingServer: true,
     timeout: 120_000,
   },

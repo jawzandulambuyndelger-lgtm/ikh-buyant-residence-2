@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { MapPin, Phone, ExternalLink } from "lucide-react";
+import { Phone, ExternalLink } from "lucide-react";
 import { APARTMENTS, PROJECT_CONFIG, PROJECT_IMAGES } from "@/data/project";
 import { useLanguage } from "@/lib/language-context";
 
@@ -102,10 +102,6 @@ export function Footer() {
                   <Phone className="h-4 w-4 text-[#B99A5B] shrink-0" />
                   <span>{PROJECT_CONFIG.contact.phone}</span>
                 </a>
-              </li>
-              <li className="flex items-start gap-2.5">
-                <MapPin className="h-4 w-4 text-[#B99A5B] shrink-0 mt-0.5" />
-                <span>{PROJECT_CONFIG.shortAddress[lang]}</span>
               </li>
               <li className="pt-1 space-y-2">
                 <a

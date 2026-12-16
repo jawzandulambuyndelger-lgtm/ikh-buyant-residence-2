@@ -7,19 +7,16 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint src",
-    "admin:password": "node scripts/admin-password.mjs",
-    "test:admin": "node --test tests/admin-system.test.cjs",
-    "test:viewer": "node --test tests/residence-model.test.cjs && playwright test"
+    "test:viewer": "node --test tests/residence-model.test.cjs && playwright test building-viewer",
+    "test": "node --test tests/residence-model.test.cjs && playwright test"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
     "lucide-react": "^0.511.0",
     "next": "^15.3.2",
-    "proper-lockfile": "^4.1.2",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "server-only": "^0.0.1",
     "three": "^0.187.0"
   },
   "devDependencies": {
@@ -27,7 +24,6 @@
     "@tailwindcss/postcss": "^4.1.7",
     "@types/node": "^22.15.18",
     "@types/pngjs": "^6.0.5",
-    "@types/proper-lockfile": "^4.1.4",
     "@types/react": "^19.1.4",
     "@types/react-dom": "^19.1.4",
     "@types/three": "^0.187.0",

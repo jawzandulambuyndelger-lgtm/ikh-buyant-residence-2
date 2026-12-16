@@ -1,6 +1,6 @@
 # Residence exterior viewer
 
-The homepage section at `/#project-360` uses React Three Fiber, Three.js and Drei OrbitControls. Opening the experience downloads the renderer on demand. The existing homepage, apartment catalogue, calculator and routes are preserved.
+The homepage section at `/#project-360` uses React Three Fiber, Three.js and Drei OrbitControls. Opening the experience downloads the renderer on demand. The existing homepage, apartment catalogue and informational routes are preserved.
 
 ## Architectural source and limitations
 
@@ -38,4 +38,4 @@ The loader uses the same scene, lighting, controls, transitions, fullscreen inte
 
 Run `npm run test:viewer` for model integrity, resource disposal and Chromium interaction tests. Install the browser with `npx playwright install chromium` on a new machine. `PLAYWRIGHT_CHROMIUM_EXECUTABLE` can select an existing Chromium installation.
 
-Run `npm run lint` and `npm run build` for source and production checks. Development uses `.next-dev`, while production builds use `.next`, so running a build preserves the development server's CSS and chunk files. `NEXT_DIST_DIR` can override either output directory. The admin integration tests use a production build created with `NEXT_DIST_DIR=.next-verify`.
+Run `npm run lint` and `npm run build` for source and production checks. Development uses `.next-dev`, while production builds use `.next`, so running a build preserves the development server's CSS and chunk files. `NEXT_DIST_DIR` can override either output directory.

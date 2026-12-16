@@ -3,13 +3,13 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Building2, Car, ChevronDown, Phone } from "lucide-react";
+import { ArrowRight, Building2, Car, ChevronDown } from "lucide-react";
 import { PROJECT_CONFIG, PROJECT_IMAGES } from "@/data/project";
 import { useLanguage } from "@/lib/language-context";
 import { AnimatedCounter } from "@/components/AnimatedCounter";
 import { Reveal } from "@/components/Reveal";
 import { ApartmentCatalog } from "@/components/ApartmentCatalog";
-import { PriceCalculator } from "@/components/PriceCalculator";
+import { ContactLinks } from "@/components/ContactLinks";
 import { BuildingExperience } from "@/components/building-viewer/BuildingExperience";
 
 export default function HomePage() {
@@ -116,7 +116,7 @@ export default function HomePage() {
                 </div>
               </dl>
 
-              <div className="pt-4">
+              <div className="pt-4 flex flex-wrap gap-5">
                 <Link
                   href="/about"
                   className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.16em] text-[#101D4B] uppercase border-b border-[#B99A5B] pb-1.5 hover:text-[#B99A5B] transition-colors"
@@ -124,6 +124,14 @@ export default function HomePage() {
                   <span>{t.hero.secondaryCta}</span>
                   <ArrowRight className="h-4 w-4" />
                 </Link>
+                {[
+                  { href: "/construction", label: t.about.viewConstructionCta },
+                  { href: "/location", label: t.location.title },
+                ].map(item => (
+                  <Link key={item.href} href={item.href} className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.16em] text-[#101D4B] uppercase border-b border-[#B99A5B] pb-1.5 hover:text-[#B99A5B] transition-colors">
+                    {item.label}<ArrowRight className="h-4 w-4" />
+                  </Link>
+                ))}
               </div>
             </Reveal>
 
@@ -196,10 +204,7 @@ export default function HomePage() {
       {/* 4. INTERACTIVE APARTMENT SELECTION */}
       <ApartmentCatalog compact />
 
-      {/* 5. PRICE & PAYMENT CALCULATOR */}
-      <PriceCalculator />
-
-      {/* 6. INFRASTRUCTURE & PARKING HIGHLIGHT */}
+      {/* 5. INFRASTRUCTURE & PARKING HIGHLIGHT */}
       <section className="py-24 bg-[#F5F6F8] border-t border-[#C8CDD8]/40">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -270,7 +275,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 7. SALES CONTACT CTA BANNER */}
+      {/* 6. PROJECT CONTACT INFORMATION */}
       <section className="py-20 bg-[#08142F] text-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
           <div className="max-w-2xl">
@@ -278,29 +283,14 @@ export default function HomePage() {
               {t.contact.eyebrow}
             </p>
             <h2 className="font-editorial text-3xl sm:text-4xl font-semibold tracking-[0.04em]">
-              {t.contact.formTitle}
+              {t.contact.title}
             </h2>
             <p className="mt-3 text-sm sm:text-base text-[#C8CDD8]">
               {t.contact.subtitle}
             </p>
           </div>
 
-          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 shrink-0">
-            <a
-              href={PROJECT_CONFIG.contact.phoneHref}
-              className="inline-flex items-center justify-center gap-2.5 border border-white/30 px-7 py-4 text-xs font-semibold tracking-[0.14em] text-white uppercase hover:bg-white hover:text-[#08142F] transition-colors"
-            >
-              <Phone className="h-4 w-4 text-[#B99A5B]" />
-              <span>{PROJECT_CONFIG.contact.phone}</span>
-            </a>
-            <Link
-              href="/contact"
-              className="inline-flex items-center justify-center gap-2.5 bg-[#B99A5B] px-7 py-4 text-xs font-semibold tracking-[0.16em] text-[#08142F] uppercase hover:bg-[#D4BA80] transition-colors"
-            >
-              <span>{t.nav.bookCta}</span>
-              <ArrowRight className="h-4 w-4" />
-            </Link>
-          </div>
+          <ContactLinks />
         </div>
       </section>
     </>

@@ -26,7 +26,6 @@ export interface ConstructionBlock {
   floors: number;
   statusKey: "ongoing_second_floor" | "ongoing_fourth_floor" | "planned";
   statusLabel: LocalizedText;
-  bookingLabel?: LocalizedText;
   note: LocalizedText;
   handoverNote?: LocalizedText;
 }
@@ -75,10 +74,9 @@ export const PROJECT_CONFIG = {
   },
   contact: {
     phone: "7288-6000",
-    phoneHref: "tel:+97672886000",
+    phoneHref: "tel:72886000",
     facebookOfficial: "https://www.facebook.com/IKHBUYANTRESIDENCE2.business.page/",
     facebookSales: "https://www.facebook.com/ikhbuyantresidence2/",
-    inquiryEndpoint: "/api/inquiries",
   },
   map: {
     // Address-based search URL until exact GPS coordinates are confirmed by the developer
@@ -109,29 +107,14 @@ export const PROJECT_CONFIG = {
     heatedGarageAreaSqm: 7087,
     garageLevels: 2,
   },
-  /**
-   * Editable pricing configuration.
-   * Set confirmedPricePerSqm to a positive number once the sales team confirms current pricing.
-   */
-  pricing: {
-    isPriceConfirmed: false,
-    confirmedPricePerSqm: null as number | null,
-    currency: "₮",
-    downPaymentOptions: [20, 30, 50, 70, 100],
-    defaultTermMonths: 24,
-    unconfirmedNotice: {
-      mn: "Үнийн мэдээллийг борлуулалтын албанаас авна уу",
-      en: "Please contact the sales office for current pricing information",
-    },
-  },
   constructionProgress: {
     lastUpdated: {
       mn: "2026 оны сүүл үеийн мэдээлэл",
       en: "Late 2026 update",
     },
     summary: {
-      mn: "Барилгын ажил төлөвлөгөөний дагуу үргэлжилж байна. 6-р блок 4-р давхрын, 7-р блок 2-р давхрын цутгалтын шатанд явж байна. 6 болон 7-р блокийн захиалга авч байна.",
-      en: "Construction is progressing according to plan. Block 6 is at fourth-floor concrete pouring and Block 7 is at second-floor concrete pouring. Reservations are open for Blocks 6 and 7.",
+      mn: "Барилгын ажил төлөвлөгөөний дагуу үргэлжилж байна. 6-р блок 4-р давхрын, 7-р блок 2-р давхрын цутгалтын шатанд явж байна.",
+      en: "Construction is progressing according to plan. Block 6 is at fourth-floor concrete pouring and Block 7 is at second-floor concrete pouring.",
     },
     blocks: [
       {
@@ -189,7 +172,6 @@ export const PROJECT_CONFIG = {
         floors: 16,
         statusKey: "ongoing_fourth_floor",
         statusLabel: { mn: "4-Р ДАВХРЫН ЦУТГАЛТ", en: "4th Floor Concrete Pouring" },
-        bookingLabel: { mn: "ЗАХИАЛГА АВЧ БАЙНА", en: "Reservations Open" },
         note: {
           mn: "Угсралт болон цутгалтын ажил үргэлжилж, 4-р давхрын цутгалтын шатанд хүрсэн.",
           en: "Assembly and concrete pouring ongoing; reached 4th-floor concrete pouring stage.",
@@ -204,7 +186,6 @@ export const PROJECT_CONFIG = {
         floors: 16,
         statusKey: "ongoing_second_floor",
         statusLabel: { mn: "2-Р ДАВХРЫН ЦУТГАЛТ", en: "2nd Floor Concrete Pouring" },
-        bookingLabel: { mn: "ЗАХИАЛГА АВЧ БАЙНА", en: "Reservations Open" },
         note: {
           mn: "Угсралт, бетон цутгалтын ажил үргэлжилж, 2-р давхрын цутгалтын шатанд явж байна. 2028 оны 1-р улиралд ашиглалтад орно",
           en: "Assembly and concrete pouring work is ongoing at the second-floor concrete pouring stage. Scheduled for handover in Q1 2028.",

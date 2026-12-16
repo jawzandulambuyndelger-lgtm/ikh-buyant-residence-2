@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { LanguageProvider } from "@/lib/language-context";
-import { SiteChrome } from "@/components/SiteChrome";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: {
@@ -44,7 +45,9 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen flex flex-col bg-white text-[#17213B] antialiased">
         <LanguageProvider>
-          <SiteChrome>{children}</SiteChrome>
+          <Header />
+          <main className="flex-1">{children}</main>
+          <Footer />
         </LanguageProvider>
       </body>
     </html>
