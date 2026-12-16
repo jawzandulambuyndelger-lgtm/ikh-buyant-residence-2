@@ -1,0 +1,86 @@
+.heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; margin-bottom: 36px; }
+.viewer { position: relative; overflow: hidden; border: 1px solid #c8cdd880; background: #e8ecec; box-shadow: 0 24px 60px -36px #08142f55; }
+.viewer:focus-visible { outline: 2px solid #b99a5b; outline-offset: 5px; }
+.stage { position: relative; height: clamp(480px, 51vw, 660px); isolation: isolate; }
+.canvas, .poster { position: absolute; inset: 0; }
+.canvas { touch-action: none; cursor: grab; }
+.canvas:active { cursor: grabbing; }
+.poster { z-index: 1; }
+.posterShade { position: absolute; inset: 0; background: linear-gradient(180deg, #08142f66, #08142f44 35%, #08142fa6); }
+.stageHeader { position: absolute; z-index: 2; top: 28px; left: 30px; right: 30px; display: flex; justify-content: space-between; align-items: center; color: #101d4b; pointer-events: none; }
+.onPoster { color: #fff; }
+.identity { display: flex; align-items: center; gap: 11px; }
+.identityMark { border: 1px solid #b99a5b99; padding: 10px; color: #b99a5b; }
+.projectName, .projectEdition { display: block; }
+.projectName { font-size: 13px; letter-spacing: 0.18em; font-weight: 600; }
+.projectEdition { margin-top: 3px; font-size: 8px; letter-spacing: 0.22em; }
+.liveBadge { display: flex; gap: 8px; align-items: center; border: 1px solid #aeb8bf88; padding: 8px 11px; font-size: 9px; font-weight: 600; letter-spacing: 0.14em; background: #ffffff33; backdrop-filter: blur(8px); }
+.liveBadge > span { width: 5px; height: 5px; border-radius: 50%; background: #b99a5b; }
+.entry { position: absolute; z-index: 3; inset: 80px 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 23px; text-align: center; color: white; }
+.entry p { font-size: 12px; line-height: 1.8; max-width: 460px; color: #e2e5eb; }
+.orbitIcon { width: 128px; height: 128px; display: grid; place-content: center; position: relative; border: 1px solid #ffffff66; border-radius: 50%; font-family: var(--font-serif); font-size: 47px; font-weight: 500; background: #08142f26; backdrop-filter: blur(4px); }
+.orbitIcon span { position: absolute; top: 24px; right: 20px; font-size: 27px; color: #d4ba80; }
+.orbitIcon::before { content: ""; position: absolute; inset: 15px -15px; border: 1px solid #d4ba8099; border-radius: 50%; transform: rotate(-28deg); }
+.enterButton { display: inline-flex; min-height: 50px; align-items: center; justify-content: center; gap: 18px; padding: 16px 27px; background: #b99a5b; color: #08142f; font-size: 11px; letter-spacing: 0.14em; font-weight: 700; cursor: pointer; transition: background 160ms; }
+.enterButton:hover { background: #d4ba80; }
+.spinner { animation: spin 1.3s linear infinite; color: #d4ba80; }
+.failureText { background: #08142f99; padding: 18px 22px; }
+.zoomControls { position: absolute; right: 26px; bottom: 76px; z-index: 2; display: flex; flex-direction: column; border: 1px solid #c1c8cc; background: #fffffff0; box-shadow: 0 5px 15px #08142f0d; }
+.zoomControls button { display: grid; place-items: center; width: 44px; height: 44px; cursor: pointer; color: #101d4b; }
+.zoomControls button + button { border-top: 1px solid #c8cdd880; }
+.zoomControls button:hover { background: #f0ede6; }
+.gestureHint { position: absolute; bottom: 26px; left: 30px; right: 80px; display: flex; align-items: center; gap: 10px; color: #384550; font-size: 11px; pointer-events: none; }
+.sceneLabel { position: absolute; bottom: 23px; right: 27px; font-size: 17px; color: #687578; font-family: var(--font-serif); }
+.toolbar { min-height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 13px 22px; background: #fff; border-top: 1px solid #c8cdd880; }
+.presets, .tools { display: flex; align-items: center; gap: 5px; }
+.presets button { cursor: pointer; padding: 11px 15px; min-height: 42px; color: #566071; font-size: 11px; transition: color 160ms, background 160ms; white-space: nowrap; }
+.presets button.selected { background: #101d4b; color: #fff; }
+.presets button:hover:enabled { background: #e9e6de; color: #101d4b; }
+.tools { border-left: 1px solid #c8cdd880; padding-left: 15px; gap: 7px; }
+.tools button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-width: 42px; height: 42px; padding: 0 10px; color: #101d4b; cursor: pointer; font-size: 11px; }
+.tools button:hover:enabled, .tools button[aria-pressed="true"] { background: #f0ede6; color: #80642c; }
+.toolbar button:disabled { opacity: 0.35; cursor: default; }
+.viewer button:focus-visible { outline: 2px solid #b99a5b; outline-offset: 3px; }
+.details { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-top: 23px; color: #6a7180; }
+.facts { display: flex; gap: 23px; font-size: 10px; }
+.facts strong { margin-right: 4px; font-weight: 600; font-size: 14px; color: #101d4b; }
+.details > p { font-size: 10px; max-width: 320px; text-align: right; line-height: 1.6; }
+.expanded { position: fixed; inset: 0; z-index: 200; width: 100%; height: 100%; height: 100dvh; display: flex; flex-direction: column; border: 0; }
+.expanded .stage { flex: 1; height: auto; min-height: 0; }
+.expanded .toolbar { flex-shrink: 0; padding-bottom: max(13px, env(safe-area-inset-bottom)); }
+.expanded .stageHeader { right: 82px; }
+.closeButton { position: absolute; top: 28px; right: 26px; z-index: 5; display: grid; place-items: center; background: #ffffffeb; color: #101d4b; width: 42px; height: 42px; cursor: pointer; border: 1px solid #c8cdd880; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (max-width: 1023px) {
+  .heading { align-items: flex-start; flex-direction: column; gap: 20px; }
+  .details { align-items: flex-start; }
+  .resetText { display: none; }
+  .presets button { padding-inline: 12px; }
+}
+@media (max-width: 639px) {
+  .stage { height: 510px; }
+  .stageHeader { top: 21px; left: 18px; right: 18px; }
+  .identityMark { display: none; }
+  .projectName { font-size: 11px; }
+  .liveBadge { font-size: 8px; padding: 7px; letter-spacing: 0.07em; }
+  .entry { gap: 22px; }
+  .entry p { max-width: 245px; font-size: 11px; }
+  .enterButton { font-size: 10px; padding-inline: 20px; }
+  .toolbar { flex-wrap: wrap; justify-content: center; padding: 10px; gap: 7px; }
+  .presets { justify-content: center; width: 100%; gap: 1px; }
+  .presets button { padding: 10px 12px; font-size: 10px; }
+  .tools { border-left: 0; padding-left: 0; width: 100%; justify-content: center; border-top: 1px solid #c8cdd84d; padding-top: 6px; gap: 20px; }
+  .resetText { display: inline; }
+  .zoomControls { right: 17px; bottom: 66px; }
+  .gestureHint { left: 18px; bottom: 23px; font-size: 10px; }
+  .desktopHint { display: none; }
+  .sceneLabel { right: 19px; }
+  .details { flex-direction: column; gap: 15px; padding-top: 20px; }
+  .facts { width: 100%; justify-content: space-between; gap: 8px; font-size: 9px; }
+  .facts strong { display: block; margin: 0 0 3px; font-size: 15px; }
+  .details > p { max-width: none; text-align: left; font-size: 9px; }
+  .closeButton { right: 17px; top: 17px; }
+  .expanded .stageHeader { right: 75px; }
+  .expanded .liveBadge { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .spinner { animation: none; } }
